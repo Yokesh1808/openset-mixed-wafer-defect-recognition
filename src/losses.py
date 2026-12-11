@@ -119,4 +119,4 @@ if __name__ == "__main__":
     id_e = compute_energy_score(id_logits).numpy()
     ood_e = compute_energy_score(ood_logits).numpy()
     metrics = compute_ood_metrics(id_e, ood_e)
-    print(f"Energy OOD sanity check : AUROC = {metrics['auroc']:.4f} | FPR@95 = {metrics['fpr95']:.4f}")
+    print(f"Energy OOD sanity check : AUROC = {metrics['auroc']:.4f} | FPR@95 = {metrics['fpr95']:.4  f}")
