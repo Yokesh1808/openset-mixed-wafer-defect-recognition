@@ -1,0 +1,10 @@
+backbone,train_method,ood_scorer,id_acc,id_macro_f1,ood_auroc,ood_fpr95,auroc_3mix,fpr95_3mix,auroc_4mix,fpr95_4mix
+resnet18,CE,MSP,99.14,99.06,94.14,40.39,94.93,37.68,91.56,43.67
+resnet18,CE,Energy,99.14,99.06,91.2,28.02,91.21,27.07,91.16,32.4
+resnet18,SUPCON,Energy,98.95,98.74,83.28,56.66,80.43,60.42,92.54,27.26
+convnext_tiny,CE,MSP,97.38,97.37,85.96,61.23,83.34,65.7,94.48,23.74
+convnext_tiny,CE,Energy,97.38,97.37,91.62,53.0,89.41,60.23,98.81,5.61
+convnext_tiny,SUPCON,Energy,98.53,98.46,80.86,72.12,83.02,69.22,73.85,78.45
+vit_tiny,CE,MSP,96.24,96.29,72.2,78.45,68.32,79.64,84.78,57.37
+vit_tiny,CE,Energy,96.24,96.29,77.74,77.35,73.25,79.78,92.31,41.25
+vit_tiny,SUPCON,Energy,97.0,97.02,74.96,69.08,71.17,72.93,87.3,35.06
